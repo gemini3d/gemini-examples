@@ -44,12 +44,18 @@ indat_file = 'inputs/initial_conditions.h5'
 
 &efield
 dtE0 = 30.0
+
 E0_dir = 'inputs/Efield/'
 /
 
 &Jpar
 flagJpar=.false.
 /
+
+! (optional - off by default) assume background current divergence free?
+!&nodivJ0
+!flagnodivJ0 = .false.
+!/
 
 &precip_BG
 PhiWBG=1e-6    ! total energy flux, mW/m2

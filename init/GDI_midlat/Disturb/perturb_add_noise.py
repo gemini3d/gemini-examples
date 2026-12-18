@@ -6,7 +6,9 @@ import numpy.random
 import gemini3d.read
 import gemini3d.write
 
-# WARNING: Values in this code are extremely unrealistic (LL - 2025-07-11)
+# Notes:  
+#   - Need to enforce periodicity in the initial condition
+#   - User needs to toggle flagnodivJ0=.false.
 
 def perturb_add_noise(cfg: dict[str, T.Any], xg: dict[str, T.Any]):
     """
